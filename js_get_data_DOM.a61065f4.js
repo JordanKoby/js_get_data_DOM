@@ -1,0 +1,2 @@
+"use strict";document.addEventListener("DOMContentLoaded",function(){var t=document.querySelectorAll(".population"),e=document.querySelector(".total-population"),n=document.querySelector(".average-population"),o=Array.from(t).map(function(t){return parseInt(t.textContent.replace(/,/g,""),10)}),r=o.reduce(function(t,e){return t+e},0),u=Math.round(r/o.length),a=function(t){return t.toLocaleString("en-US")};e.textContent=a(r),n.textContent=a(u)});
+//# sourceMappingURL=js_get_data_DOM.a61065f4.js.map
